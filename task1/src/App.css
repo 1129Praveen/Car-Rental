@@ -1,0 +1,66 @@
+/* 🌞 Light mode (default) */
+body {
+  background: #ffffff;
+  color: #1a1a1a;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  transition: background 0.4s ease, color 0.4s ease;
+  
+}
+
+/* 🌙 Dark mode */
+body.dark {
+  background: #0d1117; /* deep black/blue */
+  color: #e6edf3; /* soft white */
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  font-weight: 600;
+  transition: color 0.4s ease;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3 {
+  color: #ff0000; /* glowing blue in dark mode */
+}
+
+/* Links */
+a {
+  color: #2563eb;
+  transition: color 0.3s ease;
+}
+
+body.dark a {
+  color: #facc15; /* yellow accent */
+}
+
+/* =====================
+   THEME TOGGLE BUTTON
+   ===================== */
+.theme-toggle-btn {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  background: #2563eb;
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.theme-toggle-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Dark mode button style */
+body.dark .theme-toggle-btn {
+  background: #facc15; /* yellow */
+  color: #111;
+}
+
+body.dark .theme-toggle-btn:hover {
+  background: #eab308; /* darker yellow */
+}

@@ -1,0 +1,91 @@
+/* Header base */
+.header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  backdrop-filter: blur(8px);
+}
+
+body.dark .header {
+  background: #1f2937;
+  border-color: #374151;
+
+}
+
+/* Container */
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  display: inline-flex;
+  height: 36px;
+  width: 36px;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 10px;
+  
+}
+
+body.dark .logo-icon {
+  background: #fbbf24;
+  color: #000;
+}
+
+/* Right side actions */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* My Bookings link */
+.my-bookings {
+  font-size: 14px;
+  text-decoration: underline;
+  color: #2563eb;
+}
+
+body.dark .my-bookings {
+  color: #fbbf24;
+}
+
+/* Theme button */
+.theme-toggle-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  background: #2563eb;
+  color: #fff;
+  transition: background 0.2s ease;
+}
+
+.theme-toggle-btn:hover {
+  background: #1e40af;
+}
+
+body.dark .theme-toggle-btn {
+  background: #fbbf24;
+  color: #000;
+}
+
+body.dark .theme-toggle-btn:hover {
+  background: #f59e0b;
+}
